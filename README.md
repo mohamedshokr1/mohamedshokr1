@@ -21,10 +21,10 @@
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=mo-shokr2007&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mo-shokr2007&theme=tokyonight" alt="GitHub stats" />
 <img height="160" src="https://streak-stats.demolab.com?user=mo-shokr2007&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mo-shokr2007&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mo-shokr2007&theme=tokyonight" alt="Profile details" />
 
 </div>
 
