@@ -28,18 +28,6 @@
 
 </div>
 
-## My contribution snake 🐍
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mo-shokr2007/mo-shokr2007/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mo-shokr2007/mo-shokr2007/output/github-contribution-grid-snake.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/mo-shokr2007/mo-shokr2007/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
-
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=mo-shokr2007&color=2E9EF7&style=flat-square&label=Profile+views" alt="Profile views" />
