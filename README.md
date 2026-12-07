@@ -1,35 +1,27 @@
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=2800&pause=900&color=2E9EF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mohamed+Shokr+%F0%9F%91%8B;Biology+student+from+Egypt+%F0%9F%87%AA%F0%9F%87%AC;Hobbyist+programmer;I+build+small+tools+that+help+people)](https://git.io/typing-svg)
-
+  <img src="assets/banner.png" alt="Mohamed Shokr" width="100%">
 </div>
 
-## About me
+## Hi, I'm Mohamed
 
-- 🎓 Biology student in Egypt
-- 💻 Programming is my hobby on the side — I like building small tools that solve real problems
-- 🕌 I make Quran recitation videos and short clips
-- 🌱 Currently learning: web development and Python
+Biology student in Egypt. Coding is a hobby I picked up on the side, and most of what I build starts from something I needed myself.
 
-## Things I built
+- 🎓 Studying biology
+- 🧰 Python and JavaScript mostly, plus a little Flutter and Kotlin when a project needs an app
+- 🌱 Learning web development and backend basics
+- 🕌 In my free time I make Quran recitation videos
 
-- **BIO 131 Quiz** — a full quiz website for my biology course: question bank, student logins, live results, and an admin panel ([bio131-quiz.pages.dev](https://bio131-quiz.pages.dev))
-- **Lesson Finder Bot** — a Telegram bot that finds the exact source lesson of short lecture clips
-- **Quran reels pipeline** — tools that turn recitation audio into subtitled short videos
+## What I've built
 
-## Stats
+**BIO 131 Quiz** — a quiz site for my biology course: question bank, student accounts, live results and an admin panel. Live at [bio131-quiz.pages.dev](https://bio131-quiz.pages.dev). The code is private because it holds the course question bank.
 
-<div align="center">
+**Lesson Finder Bot** — a Telegram bot that takes a short clip from a lecture and returns the full lesson and the minute it came from. Private.
 
-<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mo-shokr2007&theme=tokyonight" alt="GitHub stats" />
-<img height="160" src="https://streak-stats.demolab.com?user=mo-shokr2007&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+**Quran reels pipeline** — scripts that turn recitation audio into subtitled vertical videos and schedule them. Private.
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mo-shokr2007&theme=tokyonight" alt="Profile details" />
+## Forks I keep up to date
 
-</div>
+- [ArchiveTune](https://github.com/roperto-almasry/ArchiveTune) — Android music player, Kotlin
+- [flow](https://github.com/roperto-almasry/flow) — personal finance tracker, Flutter
 
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=mo-shokr2007&color=2E9EF7&style=flat-square&label=Profile+views" alt="Profile views" />
-
-</div>
+<sub>Biology first, code second.</sub>
