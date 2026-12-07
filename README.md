@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Mohamed Shokr" width="100%">
+  <img src="assets/header.svg" alt="Mohamed Shokr" width="100%">
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3200&pause=1100&color=2E9EF7&center=true&vCenter=true&width=560&lines=Hi%2C+I%27m+Mohamed;Biology+student+in+Egypt;I+build+small+tools+that+solve+real+problems" alt="Hi, I'm Mohamed">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3400&pause=1000&color=2E9EF7&center=true&vCenter=true&width=620&lines=Hi%2C+I%27m+Mohamed;Biology+student+in+Egypt;I+build+small+tools+that+solve+real+problems" alt="Hi, I'm Mohamed">
 </div>
 
 ## About
@@ -15,9 +15,7 @@ Biology student in Egypt. Coding is a hobby I picked up on the side, and most of
 - 🌱 Learning web development and backend basics
 - 🕌 In my free time I make Quran recitation videos
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=2000&pause=500&color=94A3B8&center=true&vCenter=true&width=420&lines=Python;JavaScript;Flutter;Kotlin;SQL" alt="Python, JavaScript, Flutter, Kotlin, SQL">
-</div>
+<img src="assets/divider.svg" width="100%" alt="">
 
 ## What I've built
 
@@ -30,6 +28,12 @@ Biology student in Egypt. Coding is a hobby I picked up on the side, and most of
 **Quran reels pipeline**: scripts that turn recitation audio into subtitled vertical videos and schedule them.
 
 Forks I keep up to date: ArchiveTune (Android music player) and flow (personal finance tracker).
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,flutter,kotlin,mysql" alt="Python, JavaScript, Flutter, Kotlin, SQL">
+</div>
 
 <sub>Biology first, code second.</sub>
 
