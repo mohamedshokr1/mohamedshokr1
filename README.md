@@ -2,7 +2,11 @@
   <img src="assets/banner.png" alt="Mohamed Shokr" width="100%">
 </div>
 
-## Hi, I'm Mohamed
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3200&pause=1100&color=2E9EF7&center=true&vCenter=true&width=560&lines=Hi%2C+I%27m+Mohamed;Biology+student+in+Egypt;I+build+small+tools+that+solve+real+problems" alt="Hi, I'm Mohamed">
+</div>
+
+## About
 
 Biology student in Egypt. Coding is a hobby I picked up on the side, and most of what I build starts from something I needed myself.
 
@@ -13,15 +17,12 @@ Biology student in Egypt. Coding is a hobby I picked up on the side, and most of
 
 ## What I've built
 
-**BIO 131 Quiz** — a quiz site for my biology course: question bank, student accounts, live results and an admin panel. Live at [bio131-quiz.pages.dev](https://bio131-quiz.pages.dev). The code is private because it holds the course question bank.
+**BIO 131 Quiz**: a quiz site for my biology course, with a question bank, student accounts, live results and an admin panel. Live at [bio131-quiz.pages.dev](https://bio131-quiz.pages.dev).
 
-**Lesson Finder Bot** — a Telegram bot that takes a short clip from a lecture and returns the full lesson and the minute it came from. Private.
+**Lesson Finder Bot**: a Telegram bot that takes a short clip from a lecture and returns the full lesson and the minute it came from.
 
-**Quran reels pipeline** — scripts that turn recitation audio into subtitled vertical videos and schedule them. Private.
+**Quran reels pipeline**: scripts that turn recitation audio into subtitled vertical videos and schedule them.
 
-## Forks I keep up to date
-
-- [ArchiveTune](https://github.com/roperto-almasry/ArchiveTune) — Android music player, Kotlin
-- [flow](https://github.com/roperto-almasry/flow) — personal finance tracker, Flutter
+Forks I keep up to date: ArchiveTune (Android music player) and flow (personal finance tracker).
 
 <sub>Biology first, code second.</sub>
