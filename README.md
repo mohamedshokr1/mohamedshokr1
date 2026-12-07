@@ -3,14 +3,14 @@
 </div>
 
 <div align="center">
-  <img src="assets/typing.svg" alt="Science student in Egypt. I build small tools that solve real problems.">
+  <img src="assets/typing.svg" alt="Science student in Egypt.">
 </div>
 
 ## About
 
-Science student in Egypt. Coding is a hobby I picked up on the side, and most of what I build starts from something I needed myself.
+Science student in Egypt, and I have built a few real projects on the side.
 
-- 🎓 Studying biology
+- 🎓 Studying at the Faculty of Science
 - 🧰 Python and JavaScript mostly, plus a little Flutter and Kotlin when a project needs an app
 - 🌱 Learning web development and backend basics
 - 🕌 In my free time I make Quran recitation videos
@@ -45,9 +45,9 @@ Python · JavaScript · Flutter · Kotlin · SQL
 
 ## بالعربي
 
-طالب في كلية علوم في مصر. البرمجة هواية على الجنب، وأغلب اللي بعمله بيبدأ من حاجة كنت محتاجها أنا.
+طالب في كلية علوم في مصر، وبنيت كام مشروع حقيقي على جنب.
 
-- 🎓 بدرس بيولوجيا
+- 🎓 بدرس في كلية العلوم
 - 🧰 بايثون وجافاسكريبت أكتر حاجة، وشوية Flutter وKotlin لما المشروع محتاج تطبيق
 - 🌱 بتعلم تطوير الويب وأساسيات الباك-إند
 - 🕌 في وقت فراغي بعمل فيديوهات تلاوات
