@@ -8,7 +8,7 @@
 
 ## About
 
-Science student in Egypt, and I have built a few real projects on the side.
+Science student in Egypt.
 
 - 🎓 Studying at the Faculty of Science
 - 🧰 Python and JavaScript mostly, plus a little Flutter and Kotlin when a project needs an app
@@ -19,15 +19,13 @@ Science student in Egypt, and I have built a few real projects on the side.
 
 ## What I've built
 
-**BIO 131 Quiz**: a quiz site for my biology course, with a question bank, student accounts, live results and an admin panel. Live at [bio131-quiz.pages.dev](https://bio131-quiz.pages.dev).
+**BIO 131 Quiz** — a quiz site for my biology course, with a question bank, student accounts, live results and an admin panel. Live at [bio131-quiz.pages.dev](https://bio131-quiz.pages.dev).
 
-**Lesson Finder Bot**: a Telegram bot that takes a short clip from a lecture and returns the full lesson and the minute it came from.
+**qarenly** — an Arabic RTL price comparison for Egyptian stores, with Amazon.eg, noon and Jumia side by side. Live at [qarenly.fkdc60.workers.dev](https://qarenly.fkdc60.workers.dev).
 
-**Epic Free Games Bot**: a Telegram bot that watches the Epic Games Store and sends subscribers each new free game, with an admin panel and scheduled checks.
+**ar-subs** — Arabic SRT subtitles for any video or audio file, using ffmpeg and Groq, OpenAI or Deepgram. [github.com/mohamedshokr1/ar-subs](https://github.com/mohamedshokr1/ar-subs)
 
-**Quran reels pipeline**: scripts that turn recitation audio into subtitled vertical videos and schedule them.
-
-Forks I keep up to date: ArchiveTune (Android music player) and flow (personal finance tracker).
+**lecture-notes** — a recorded lecture in, a transcript, a summary and 20 review questions out. [github.com/mohamedshokr1/lecture-notes](https://github.com/mohamedshokr1/lecture-notes)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -45,26 +43,24 @@ Python · JavaScript · Flutter · Kotlin · SQL
 
 ## بالعربي
 
-طالب في كلية علوم في مصر، وبنيت كام مشروع حقيقي على جنب.
+طالب في كلية علوم في مصر.
 
-- 🎓 بدرس في كلية العلوم
-- 🧰 بايثون وجافاسكريبت أكتر حاجة، وشوية Flutter وKotlin لما المشروع محتاج تطبيق
-- 🌱 بتعلم تطوير الويب وأساسيات الباك-إند
-- 🕌 في وقت فراغي بعمل فيديوهات تلاوات
+- 🎓 أدرس في كلية العلوم
+- 🧰 أستخدم بايثون وجافاسكريبت غالبًا، مع قليل من Flutter وKotlin عند الحاجة إلى تطبيق
+- 🌱 أتعلم تطوير الويب وأساسيات الواجهة الخلفية
+- 🕌 في وقت فراغي أنتج فيديوهات تلاوات
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-### اللي عملته
+### ما بنيته
 
-**BIO 131 Quiz**: موقع كويز لمادة البيولوجيا بتاعتي، فيه بنك أسئلة وحسابات طلبة ونتايج لايف ولوحة أدمن. شغال على [bio131-quiz.pages.dev](https://bio131-quiz.pages.dev).
+**BIO 131 Quiz** — موقع اختبارات لمادة البيولوجيا، يضم بنك أسئلة وحسابات للطلاب ونتائج مباشرة ولوحة تحكم للمشرف. يعمل على [bio131-quiz.pages.dev](https://bio131-quiz.pages.dev).
 
-**Lesson Finder Bot**: بوت تليجرام بياخد مقطع صغير من محاضرة ويرجّعلك الدرس الكامل والدقيقة اللي اتقال فيها.
+**qarenly** — مقارنة أسعار بواجهة عربية من اليمين إلى اليسار بين متاجر مصرية، وفيها Amazon.eg وnoon وJumia جنبًا إلى جنب. يعمل على [qarenly.fkdc60.workers.dev](https://qarenly.fkdc60.workers.dev).
 
-**Epic Free Games Bot**: بوت تليجرام بيراقب متجر Epic ويبعت لكل مشترك اللعبة المجانية الجديدة، مع لوحة أدمن وفحص مجدول.
+**ar-subs** — ترجمة عربية بصيغة SRT لأي ملف فيديو أو صوت، باستخدام ffmpeg وGroq أو OpenAI أو Deepgram. [github.com/mohamedshokr1/ar-subs](https://github.com/mohamedshokr1/ar-subs)
 
-**Quran reels pipeline**: سكربتات بتحوّل تسجيل التلاوة لفيديوهات طولية بترجمة وتجدولها.
-
-الفوركات اللي بحدّثها: ArchiveTune (مشغل موسيقى أندرويد) و flow (متابعة مصاريف).
+**lecture-notes** — محاضرة مسجلة، مقابل نص مفرغ وملخص وعشرون سؤال مراجعة. [github.com/mohamedshokr1/lecture-notes](https://github.com/mohamedshokr1/lecture-notes)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -74,7 +70,7 @@ Python · JavaScript · Flutter · Kotlin · SQL
 
 </div>
 
-<sub>العلوم الأول، والكود بعدين.</sub>
+<sub>العلم أولًا، ثم البرمجة.</sub>
 
 <div align="center">
   <img src="assets/footer.svg" width="100%" alt="">
