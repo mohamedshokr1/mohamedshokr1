@@ -3,12 +3,12 @@
 </div>
 
 <div align="center">
-  <img src="assets/typing.svg" alt="Biology student in Egypt. I build small tools that solve real problems.">
+  <img src="assets/typing.svg" alt="Science student in Egypt. I build small tools that solve real problems.">
 </div>
 
 ## About
 
-Biology student in Egypt. Coding is a hobby I picked up on the side, and most of what I build starts from something I needed myself.
+Science student in Egypt. Coding is a hobby I picked up on the side, and most of what I build starts from something I needed myself.
 
 - 🎓 Studying biology
 - 🧰 Python and JavaScript mostly, plus a little Flutter and Kotlin when a project needs an app
@@ -45,7 +45,7 @@ Python · JavaScript · Flutter · Kotlin · SQL
 
 ## بالعربي
 
-طالب بيولوجيا في مصر. البرمجة هواية على الجنب، وأغلب اللي بعمله بيبدأ من حاجة كنت محتاجها أنا.
+طالب في كلية علوم في مصر. البرمجة هواية على الجنب، وأغلب اللي بعمله بيبدأ من حاجة كنت محتاجها أنا.
 
 - 🎓 بدرس بيولوجيا
 - 🧰 بايثون وجافاسكريبت أكتر حاجة، وشوية Flutter وKotlin لما المشروع محتاج تطبيق
