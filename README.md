@@ -34,5 +34,5 @@ Forks I keep up to date: ArchiveTune (Android music player) and flow (personal f
 <sub>Biology first, code second.</sub>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=100&color=0b1220" alt="" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=2e9ef7" alt="" width="100%">
 </div>
