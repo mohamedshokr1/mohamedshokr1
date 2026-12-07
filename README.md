@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3400&pause=1000&color=2E9EF7&center=true&vCenter=true&width=620&lines=Hi%2C+I%27m+Mohamed;Biology+student+in+Egypt;I+build+small+tools+that+solve+real+problems" alt="Hi, I'm Mohamed">
+  <img src="assets/typing.svg" alt="Biology student in Egypt. I build small tools that solve real problems.">
 </div>
 
 ## About
@@ -32,11 +32,52 @@ Forks I keep up to date: ArchiveTune (Android music player) and flow (personal f
 <img src="assets/divider.svg" width="100%" alt="">
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,flutter,kotlin,mysql" alt="Python, JavaScript, Flutter, Kotlin, SQL">
+
+Python · JavaScript · Flutter · Kotlin · SQL
+
 </div>
 
 <sub>Biology first, code second.</sub>
 
+<img src="assets/divider.svg" width="100%" alt="">
+
+<div dir="rtl" align="right">
+
+## بالعربي
+
+طالب بيولوجيا في مصر. البرمجة هواية على الجنب، وأغلب اللي بعمله بيبدأ من حاجة كنت محتاجها أنا.
+
+- 🎓 بدرس بيولوجيا
+- 🧰 بايثون وجافاسكريبت أكتر حاجة، وشوية Flutter وKotlin لما المشروع محتاج تطبيق
+- 🌱 بتعلم تطوير الويب وأساسيات الباك-إند
+- 🕌 في وقت فراغي بعمل فيديوهات تلاوات
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+### اللي عملته
+
+**BIO 131 Quiz**: موقع كويز لمادة البيولوجيا بتاعتي، فيه بنك أسئلة وحسابات طلبة ونتايج لايف ولوحة أدمن. شغال على [bio131-quiz.pages.dev](https://bio131-quiz.pages.dev).
+
+**Lesson Finder Bot**: بوت تليجرام بياخد مقطع صغير من محاضرة ويرجّعلك الدرس الكامل والدقيقة اللي اتقال فيها.
+
+**Epic Free Games Bot**: بوت تليجرام بيراقب متجر Epic ويبعت لكل مشترك اللعبة المجانية الجديدة، مع لوحة أدمن وفحص مجدول.
+
+**Quran reels pipeline**: سكربتات بتحوّل تسجيل التلاوة لفيديوهات طولية بترجمة وتجدولها.
+
+الفوركات اللي بحدّثها: ArchiveTune (مشغل موسيقى أندرويد) و flow (متابعة مصاريف).
+
+<img src="assets/divider.svg" width="100%" alt="">
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=2e9ef7" alt="" width="100%">
+
+بايثون · جافاسكريبت · Flutter · Kotlin · SQL
+
+</div>
+
+<sub>البيولوجيا الأول، والكود بعدين.</sub>
+
+<div align="center">
+  <img src="assets/footer.svg" width="100%" alt="">
+</div>
+
 </div>
