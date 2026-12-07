@@ -37,7 +37,7 @@ Python · JavaScript · Flutter · Kotlin · SQL
 
 </div>
 
-<sub>Biology first, code second.</sub>
+<sub>Science first, code second.</sub>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -74,7 +74,7 @@ Python · JavaScript · Flutter · Kotlin · SQL
 
 </div>
 
-<sub>البيولوجيا الأول، والكود بعدين.</sub>
+<sub>العلوم الأول، والكود بعدين.</sub>
 
 <div align="center">
   <img src="assets/footer.svg" width="100%" alt="">
