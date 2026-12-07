@@ -8,14 +8,11 @@
     <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#2e9ef7"/>
       <stop offset="100%" stop-color="#8ccbff"/>
-      <animate attributeName="x1" values="0;1;0" dur="9s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="1;2;1" dur="9s" repeatCount="indefinite"/>
     </linearGradient>
   </defs>
   <rect width="1280" height="300" fill="url(#bg)"/>
   <g transform="translate(1040,150)" opacity="0.75">
     <g>
-      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="120s" repeatCount="indefinite"/>
       <polygon points="102.2,59.0 0.0,118.0 -102.2,59.0 -102.2,-59.0 -0.0,-118.0 102.2,-59.0" fill="none" stroke="#1e3a5f" stroke-width="3"/>
       <polygon points="74.5,43.0 0.0,86.0 -74.5,43.0 -74.5,-43.0 -0.0,-86.0 74.5,-43.0" fill="none" stroke="#1e3a5f" stroke-width="3"/>
       <polygon points="46.8,27.0 0.0,54.0 -46.8,27.0 -46.8,-27.0 -0.0,-54.0 46.8,-27.0" fill="none" stroke="#1e3a5f" stroke-width="3"/>

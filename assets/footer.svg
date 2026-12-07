@@ -7,6 +7,5 @@
     </linearGradient>
   </defs>
   <path d="M0 58 C 150 22, 300 22, 450 58 S 750 94, 900 58 S 1120 26, 1200 46 L1200 90 L0 90 Z" fill="url(#f)" opacity="0.5">
-    <animate attributeName="opacity" values="0.35;0.6;0.35" dur="8s" repeatCount="indefinite"/>
   </path>
 </svg>
