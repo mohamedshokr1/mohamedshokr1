@@ -16,9 +16,6 @@
 **Aman · أمان** — paste a link you got on WhatsApp and get a 0–100 scam score with the reasons, in Arabic.
 [repo](https://github.com/mohamedshokr1/aman) · [live](https://aman.fkdc60.workers.dev)
 
-**Seeraty · سيرتي** — an Arabic CV builder that exports a PDF ATS systems can actually read.
-[repo](https://github.com/mohamedshokr1/seeraty) · [live](https://seeraty.fkdc60.workers.dev/app)
-
 **Manaweb · مناوب** — find the night pharmacies in your governorate, nearest first, with the source of every row.
 [repo](https://github.com/mohamedshokr1/manaweb) · [live](https://manaweb.fkdc60.workers.dev)
 
@@ -47,9 +44,6 @@ More repos: [baqtek](https://github.com/mohamedshokr1/baqtek) · [qarenly](https
 
 **أمان** — تلصق لينك جالك على واتساب، يطلعلك درجة خطر من ١٠٠ لصفر مع الأسباب.
 [الكود](https://github.com/mohamedshokr1/aman) · [الموقع](https://aman.fkdc60.workers.dev)
-
-**سيرتي** — بناء سيرة ذاتية عربية وتصديرها PDF تقراه أنظمة الشركات فعلاً.
-[الكود](https://github.com/mohamedshokr1/seeraty) · [الموقع](https://seeraty.fkdc60.workers.dev/app)
 
 **مناوب** — صيدليات الليل في محافظتك، الأقرب الأول، ومصدر كل صف مكتوب تحته.
 [الكود](https://github.com/mohamedshokr1/manaweb) · [الموقع](https://manaweb.fkdc60.workers.dev)
