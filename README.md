@@ -9,7 +9,7 @@
 </div>
 
 <div align="center">
-  <a href="https://files.instinct.com/b70ahyc3le0k">
+  <a href="https://qawafil-demo.pages.dev">
     <img src="assets/project.png" width="100%" alt="قوافل — تقويم القوافل الطبية. قوافل طبية مجانية في محافظات مصر، في مكان واحد.">
   </a>
 </div>
