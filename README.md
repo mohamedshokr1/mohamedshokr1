@@ -6,7 +6,7 @@
 
 - 🎓 Science student, Faculty of Science
 - 🧰 JavaScript on Cloudflare Workers, Python for CLI tools, APIs and data
-- 🚀 Open to remote junior work — [mo.shokr2007@gmail.com](mailto:mo.shokr2007@gmail.com)
+- 🚀 Open to remote junior work — reach me here on GitHub
 - 🕌 In my free time I make Quran recitation videos
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -35,7 +35,7 @@ More repos: [baqtek](https://github.com/mohamedshokr1/baqtek) · [qarenly](https
 
 - 🎓 طالب في كلية العلوم
 - 🧰 جافاسكريبت على Cloudflare Workers، وبايثون لأدوات الطرفية وواجهات الـAPI والبيانات
-- 🚀 متاح لشغل remote junior — [mo.shokr2007@gmail.com](mailto:mo.shokr2007@gmail.com)
+- 🚀 متاح لشغل remote junior — كلّمني هنا على جيت هاب
 - 🕌 في وقت فراغي أنتج فيديوهات تلاوات
 
 <img src="assets/divider.svg" width="100%" alt="">
