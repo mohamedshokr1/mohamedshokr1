@@ -1,21 +1,63 @@
 <div align="center">
-  <img src="assets/banner.png" width="100%" alt="محمد شكر — Mohamed Shokr. طالب علوم · كلية العلوم. Science student.">
+  <img src="assets/header.svg" alt="Mohamed Shokr" width="100%">
 </div>
 
-<img src="assets/shimmer.svg" width="100%" alt="">
+## About
+
+- 🎓 Science student, Faculty of Science
+- 🧰 JavaScript on Cloudflare Workers, Python for CLI tools, APIs and data
+- 🚀 Open to remote junior work — reach me here on GitHub
+- 🕌 In my free time I make Quran recitation videos
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## Selected work
+
+**Aman · أمان** — paste a link you got on WhatsApp and get a 0–100 scam score with the reasons, in Arabic.
+[repo](https://github.com/mohamedshokr1/aman) · [live](https://aman.fkdc60.workers.dev)
+
+**Manaweb · مناوب** — find the night pharmacies in your governorate, nearest first, with the source of every row.
+[repo](https://github.com/mohamedshokr1/manaweb) · [live](https://manaweb.fkdc60.workers.dev)
+
+**Dawak · دواك** — look up an Egyptian medicine, its price, and the cheaper alternatives with the same active ingredient.
+[repo](https://github.com/mohamedshokr1/dawak) · [live](https://dawak.fkdc60.workers.dev)
+
+**Qawafil · قوافل** — free medical convoys in Egypt, collected from local news by a daily job (5 governorates so far).
+[repo](https://github.com/mohamedshokr1/qawafil) · [live](https://qawafil-demo.pages.dev)
+
+More repos: [baqtek](https://github.com/mohamedshokr1/baqtek) · [qarenly](https://github.com/mohamedshokr1/qarenly) · [ar-subs](https://github.com/mohamedshokr1/ar-subs) · [lecture-notes](https://github.com/mohamedshokr1/lecture-notes)
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<div dir="rtl" align="right">
+
+## بالعربي
+
+- 🎓 طالب في كلية العلوم
+- 🧰 جافاسكريبت على Cloudflare Workers، وبايثون لأدوات الطرفية وواجهات الـAPI والبيانات
+- 🚀 متاح لشغل remote junior — كلّمني هنا على جيت هاب
+- 🕌 في وقت فراغي أنتج فيديوهات تلاوات
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+### أعمال مختارة
+
+**أمان** — تلصق لينك جالك على واتساب، يطلعلك درجة خطر من ١٠٠ لصفر مع الأسباب.
+[الكود](https://github.com/mohamedshokr1/aman) · [الموقع](https://aman.fkdc60.workers.dev)
+
+**مناوب** — صيدليات الليل في محافظتك، الأقرب الأول، ومصدر كل صف مكتوب تحته.
+[الكود](https://github.com/mohamedshokr1/manaweb) · [الموقع](https://manaweb.fkdc60.workers.dev)
+
+**دواك** — تكتب اسم الدواء، يطلعلك سعره وبدائله الأرخص بنفس المادة الفعالة.
+[الكود](https://github.com/mohamedshokr1/dawak) · [الموقع](https://dawak.fkdc60.workers.dev)
+
+**قوافل** — القوافل الطبية المجانية في مصر، بيجمعها سكريبت من الأخبار كل يوم (٥ محافظات لحد دلوقتي).
+[الكود](https://github.com/mohamedshokr1/qawafil) · [الموقع](https://qawafil-demo.pages.dev)
+
+ريبوهات تانية: [باقتك](https://github.com/mohamedshokr1/baqtek) · [قارن-لي](https://github.com/mohamedshokr1/qarenly) · [ar-subs](https://github.com/mohamedshokr1/ar-subs) · [lecture-notes](https://github.com/mohamedshokr1/lecture-notes)
 
 <div align="center">
-  <img src="assets/about.png" width="100%" alt="HTML · CSS · JavaScript · React · TypeScript">
+  <img src="assets/footer.svg" width="100%" alt="">
 </div>
 
-<div align="center">
-  <a href="https://qawafil-demo.pages.dev">
-    <img src="assets/project.png" width="100%" alt="قوافل — تقويم القوافل الطبية. قوافل طبية مجانية في محافظات مصر، في مكان واحد.">
-  </a>
 </div>
-
-<div align="center">
-  <a href="https://github.com/mohamedshokr1"><img src="assets/gh-button.svg" width="44" height="44" alt="GitHub — mohamedshokr1"></a>
-</div>
-
-<div align="right" dir="ltr"><sub>© 2026 Mohamed Shokr</sub></div>
