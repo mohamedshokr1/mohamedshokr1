@@ -25,7 +25,7 @@
 **Dawak · دواك** — look up an Egyptian medicine, its price, and the cheaper alternatives with the same active ingredient.
 [repo](https://github.com/mohamedshokr1/dawak) · [live](https://dawak.fkdc60.workers.dev)
 
-**Qawafil · قوافل** — free medical convoys across Egypt's 27 governorates, collected from the news by a daily job.
+**Qawafil · قوافل** — free medical convoys in Egypt, collected from local news by a daily job (5 governorates so far).
 [repo](https://github.com/mohamedshokr1/qawafil) · [live](https://qawafil-demo.pages.dev)
 
 More repos: [baqtek](https://github.com/mohamedshokr1/baqtek) · [qarenly](https://github.com/mohamedshokr1/qarenly) · [ar-subs](https://github.com/mohamedshokr1/ar-subs) · [lecture-notes](https://github.com/mohamedshokr1/lecture-notes)
@@ -57,7 +57,7 @@ More repos: [baqtek](https://github.com/mohamedshokr1/baqtek) · [qarenly](https
 **دواك** — تكتب اسم الدواء، يطلعلك سعره وبدائله الأرخص بنفس المادة الفعالة.
 [الكود](https://github.com/mohamedshokr1/dawak) · [الموقع](https://dawak.fkdc60.workers.dev)
 
-**قوافل** — القوافل الطبية المجانية في ٢٧ محافظة، بيجمعها سكريبت من الأخبار كل يوم.
+**قوافل** — القوافل الطبية المجانية في مصر، بيجمعها سكريبت من الأخبار كل يوم (٥ محافظات لحد دلوقتي).
 [الكود](https://github.com/mohamedshokr1/qawafil) · [الموقع](https://qawafil-demo.pages.dev)
 
 ريبوهات تانية: [باقتك](https://github.com/mohamedshokr1/baqtek) · [قارن-لي](https://github.com/mohamedshokr1/qarenly) · [ar-subs](https://github.com/mohamedshokr1/ar-subs) · [lecture-notes](https://github.com/mohamedshokr1/lecture-notes)
