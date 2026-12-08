@@ -4,24 +4,31 @@
 
 ## About
 
-- 🎓 Studying at the Faculty of Science
-- 🧰 Python and JavaScript mostly, plus a little Flutter and Kotlin when a project needs an app
-- 🌱 Learning web development and backend basics
+- 🎓 Science student, Faculty of Science
+- 🧰 JavaScript on Cloudflare Workers, Python for CLI tools, APIs and data
+- 🚀 Open to remote junior work — [mo.shokr2007@gmail.com](mailto:mo.shokr2007@gmail.com)
 - 🕌 In my free time I make Quran recitation videos
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## What I've built
+## Selected work
 
-**BIO 131 Quiz** — a quiz site for my biology course, with a question bank, student accounts, live results and an admin panel. Live at [bio131-quiz.pages.dev](https://bio131-quiz.pages.dev).
+**Aman · أمان** — paste a link you got on WhatsApp and get a 0–100 scam score with the reasons, in Arabic.
+[repo](https://github.com/mohamedshokr1/aman) · [live](https://aman.fkdc60.workers.dev)
 
-**qarenly** — an Arabic RTL price comparison for Egyptian stores, with Amazon.eg, noon and Jumia side by side. Live at [qarenly.fkdc60.workers.dev](https://qarenly.fkdc60.workers.dev).
+**Seeraty · سيرتي** — an Arabic CV builder that exports a PDF ATS systems can actually read.
+[repo](https://github.com/mohamedshokr1/seeraty) · [live](https://seeraty.fkdc60.workers.dev/app)
 
-**ar-subs** — Arabic SRT subtitles for any video or audio file, using ffmpeg and Groq, OpenAI or Deepgram. [github.com/mohamedshokr1/ar-subs](https://github.com/mohamedshokr1/ar-subs)
+**Manaweb · مناوب** — find the night pharmacies in your governorate, nearest first, with the source of every row.
+[repo](https://github.com/mohamedshokr1/manaweb) · [live](https://manaweb.fkdc60.workers.dev)
 
-**lecture-notes** — a recorded lecture in, a transcript, a summary and 20 review questions out. [github.com/mohamedshokr1/lecture-notes](https://github.com/mohamedshokr1/lecture-notes)
+**Dawak · دواك** — look up an Egyptian medicine, its price, and the cheaper alternatives with the same active ingredient.
+[repo](https://github.com/mohamedshokr1/dawak) · [live](https://dawak.fkdc60.workers.dev)
 
-<sub>Science first, code second.</sub>
+**Qawafil · قوافل** — free medical convoys across Egypt's 27 governorates, collected from the news by a daily job.
+[repo](https://github.com/mohamedshokr1/qawafil) · [live](https://qawafil-demo.pages.dev)
+
+More repos: [baqtek](https://github.com/mohamedshokr1/baqtek) · [qarenly](https://github.com/mohamedshokr1/qarenly) · [ar-subs](https://github.com/mohamedshokr1/ar-subs) · [lecture-notes](https://github.com/mohamedshokr1/lecture-notes)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -29,24 +36,31 @@
 
 ## بالعربي
 
-- 🎓 أدرس في كلية العلوم
-- 🧰 أستخدم بايثون وجافاسكريبت غالبًا، مع قليل من Flutter وKotlin عند الحاجة إلى تطبيق
-- 🌱 أتعلم تطوير الويب وأساسيات الواجهة الخلفية
+- 🎓 طالب في كلية العلوم
+- 🧰 جافاسكريبت على Cloudflare Workers، وبايثون لأدوات الطرفية وواجهات الـAPI والبيانات
+- 🚀 متاح لشغل remote junior — [mo.shokr2007@gmail.com](mailto:mo.shokr2007@gmail.com)
 - 🕌 في وقت فراغي أنتج فيديوهات تلاوات
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-### ما بنيته
+### أعمال مختارة
 
-**BIO 131 Quiz** — موقع اختبارات لمادة البيولوجيا، فيه بنك أسئلة وحسابات للطلاب ونتائج مباشرة ولوحة تحكم للمشرف. يعمل على [bio131-quiz.pages.dev](https://bio131-quiz.pages.dev).
+**أمان** — تلصق لينك جالك على واتساب، يطلعلك درجة خطر من ١٠٠ لصفر مع الأسباب.
+[الكود](https://github.com/mohamedshokr1/aman) · [الموقع](https://aman.fkdc60.workers.dev)
 
-**qarenly** — مقارنة أسعار بالعربية بين متاجر مصر: Amazon.eg وnoon وJumia. يعمل على [qarenly.fkdc60.workers.dev](https://qarenly.fkdc60.workers.dev).
+**سيرتي** — بناء سيرة ذاتية عربية وتصديرها PDF تقراه أنظمة الشركات فعلاً.
+[الكود](https://github.com/mohamedshokr1/seeraty) · [الموقع](https://seeraty.fkdc60.workers.dev/app)
 
-**ar-subs** — ترجمة عربية بصيغة SRT لأي ملف فيديو أو صوت، عبر ffmpeg وGroq أو OpenAI أو Deepgram. [github.com/mohamedshokr1/ar-subs](https://github.com/mohamedshokr1/ar-subs)
+**مناوب** — صيدليات الليل في محافظتك، الأقرب الأول، ومصدر كل صف مكتوب تحته.
+[الكود](https://github.com/mohamedshokr1/manaweb) · [الموقع](https://manaweb.fkdc60.workers.dev)
 
-**lecture-notes** — محاضرة مسجلة، مقابل نص مفرغ وملخص وعشرون سؤال مراجعة. [github.com/mohamedshokr1/lecture-notes](https://github.com/mohamedshokr1/lecture-notes)
+**دواك** — تكتب اسم الدواء، يطلعلك سعره وبدائله الأرخص بنفس المادة الفعالة.
+[الكود](https://github.com/mohamedshokr1/dawak) · [الموقع](https://dawak.fkdc60.workers.dev)
 
-<sub>العلم أولًا، ثم البرمجة.</sub>
+**قوافل** — القوافل الطبية المجانية في ٢٧ محافظة، بيجمعها سكريبت من الأخبار كل يوم.
+[الكود](https://github.com/mohamedshokr1/qawafil) · [الموقع](https://qawafil-demo.pages.dev)
+
+ريبوهات تانية: [باقتك](https://github.com/mohamedshokr1/baqtek) · [قارن-لي](https://github.com/mohamedshokr1/qarenly) · [ar-subs](https://github.com/mohamedshokr1/ar-subs) · [lecture-notes](https://github.com/mohamedshokr1/lecture-notes)
 
 <div align="center">
   <img src="assets/footer.svg" width="100%" alt="">
